@@ -1,0 +1,192 @@
+.MCPPage {
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 36px 16px 48px;
+}
+
+.mcp-box {
+    width: min(820px, 100%);
+    text-align: center;
+    background: linear-gradient(180deg, rgba(11, 18, 36, 0.96), rgba(16, 27, 52, 0.94));
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+    color: #f4efe6;
+}
+
+.mcp-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #f2cf66;
+}
+
+.mcp-subtitle {
+    margin: 10px 0 20px;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: rgba(244, 239, 230, 0.84);
+}
+
+.mcp-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+.mcp-label {
+    font-size: 0.82rem;
+    color: #f0ddb0;
+}
+
+.mcp-textarea {
+    width: 100%;
+    min-height: 120px;
+    resize: vertical;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 14px;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #f4efe6;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mcp-textarea::placeholder {
+    color: rgba(244, 239, 230, 0.45);
+}
+
+.mcp-textarea:focus {
+    border-color: rgba(242, 207, 102, 0.65);
+    box-shadow: 0 0 0 3px rgba(242, 207, 102, 0.12);
+}
+
+.mcp-button {
+    align-self: center;
+    min-width: 120px;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #d4af37, #f2cf66);
+    color: #1a1f2b;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.mcp-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(212, 175, 55, 0.24);
+}
+
+.mcp-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.mcp-samples {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.sample-chip {
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    background: rgba(255, 255, 255, 0.04);
+    color: rgba(244, 239, 230, 0.86);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.sample-chip:hover {
+    background: rgba(212, 175, 55, 0.1);
+    border-color: rgba(242, 207, 102, 0.34);
+    transform: translateY(-1px);
+}
+
+.mcp-message {
+    margin-top: 18px;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 0.84rem;
+}
+
+.error-message {
+    background: rgba(220, 70, 70, 0.12);
+    border: 1px solid rgba(220, 70, 70, 0.24);
+    color: #ffb7b7;
+}
+
+.mcp-result {
+    margin-top: 22px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(212, 175, 55, 0.14);
+    border-radius: 16px;
+    padding: 18px;
+}
+
+.result-label {
+    margin: 0 0 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #f2cf66;
+}
+
+.result-text {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    color: rgba(244, 239, 230, 0.92);
+}
+
+.sql-label {
+    margin-top: 18px;
+}
+
+.sql-box {
+    margin: 0;
+    overflow-x: auto;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.28);
+    padding: 14px;
+    font-size: 0.8rem;
+    line-height: 1.65;
+    color: #f4efe6;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+@media (max-width: 600px) {
+    .MCPPage {
+        padding: 22px 12px 36px;
+    }
+
+    .mcp-box {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .mcp-subtitle,
+    .result-text,
+    .mcp-textarea {
+        font-size: 0.84rem;
+    }
+
+    .sample-chip {
+        width: 100%;
+    }
+}

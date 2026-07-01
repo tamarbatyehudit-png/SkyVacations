@@ -1,0 +1,140 @@
+.vacations-page {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vacations-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.vacations-filters button {
+  background: transparent;
+  border: 1px solid #2e6da4;
+  color: #f0ece0;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.vacations-filters button:hover,
+.vacations-filters button.active {
+  background: #2e6da4;
+  color: #f0ece0;
+  border-color: #2e6da4;
+}
+
+.vacations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.vacation-card {
+  background: linear-gradient(160deg, #0d2145 0%, #1a3a6b 100%);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #1e3a5f;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vacation-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+.card-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-destination {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #c9a84c;
+  margin-bottom: 8px;
+}
+
+.card-description {
+  font-size: 0.88rem;
+  color: #d4c5a9;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-dates {
+  font-size: 0.85rem;
+  color: #a0b4cc;
+  margin-bottom: 16px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #f0ece0;
+}
+
+.like-btn {
+  background: transparent;
+  border: 1px solid #c9a84c44;
+  color: #d4c5a9;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.like-btn:hover {
+  border-color: #c9a84c;
+  color: #c9a84c;
+}
+
+.like-btn.liked {
+  background: #c9a84c22;
+  border-color: #c9a84c;
+  color: #c9a84c;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 48px;
+}
+
+.pagination button {
+  background: transparent;
+  border: 1px solid #2e6da4;
+  color: #f0ece0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.pagination button:hover,
+.pagination button.active {
+  background: #2e6da4;
+}
